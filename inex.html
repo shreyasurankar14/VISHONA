@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VISIONA | Design Your Future</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">VISIONA<span>.</span></div>
+
+        <div class="nav-text">
+            Your future starts here
+        </div>
+    </header>
+
+    <main class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                ✦ YOUR PERSONAL LIFE PLANNER
+            </p>
+
+            <h1>
+                Your future is<br>
+                <span>yours to design.</span>
+            </h1>
+
+            <p class="description">
+                Dream bigger. Plan smarter. Build better habits.
+                Create a life that feels as beautiful as you imagined.
+            </p>
+
+            <button id="start-btn">
+                Get Started <span>→</span>
+            </button>
+
+            <p class="bottom-text">
+                A little planning. A lot of becoming.
+            </p>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="circle circle-one"></div>
+            <div class="circle circle-two"></div>
+
+            <div class="quote-card">
+                <span>YOUR NEXT CHAPTER</span>
+                <h2>Make it<br>meaningful.</h2>
+                <p>One day at a time.</p>
+            </div>
+        </div>
+
+    </main>
+    <section id="onboarding-section" class="onboarding hidden">
+
+    <div class="onboarding-box">
+
+        <p class="eyebrow">YOUR JOURNEY BEGINS</p>
+
+        <h1>Let's get to <span>know you.</span></h1>
+
+        <p class="description">
+            Tell us a little about your dreams and priorities.
+        </p>
+
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <p id="question-number">Question 1 of 5</p>
+
+        <h2 id="question-title"></h2>
+
+        <div id="answer-options"></div>
+
+        <div class="navigation-buttons">
+            <button id="back-btn">Back</button>
+            <button id="next-btn">Continue →</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- VISIONA PERSONALIZED DASHBOARD -->
+
+
+<section id="dashboard-section" class="dashboard hidden">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">VISIONA<span>.</span></div>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <button class="sidebar-link active" id="nav-home">
+            <span>⌂</span> Overview
+        </button>
+
+        <button class="sidebar-link" id="nav-vision">
+            <span>✧</span> Vision Board
+        </button>
+
+        <button class="sidebar-link" id="nav-goals">
+            <span>◎</span> My Goals
+        </button>
+
+        <button class="sidebar-link" id="nav-timetable">
+            <span>▦</span> Timetable
+        </button>
+
+        <div class="sidebar-bottom">
+            <p>Made for your dreams.</p>
+        </div>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="main-topbar">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL SPACE</p>
+                <h1 class="dashboard-heading">
+                    Welcome to your <span>new chapter.</span>
+                </h1>
+            </div>
+
+            <button id="customize-btn">
+                ✦ Customize
+            </button>
+        </header>
+
+
+        <!-- PROGRESS OVERVIEW -->
+
+        <section class="overview-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="card-label">YOUR JOURNEY</p>
+                    <h2>Your progress overview</h2>
+                </div>
+            </div>
+
+            <div class="overview-grid">
+
+                <div class="overview-card">
+                    <p>Goal completion</p>
+                    <h2 id="goal-progress-text">0%</h2>
+
+                    <div class="progress-track">
+                        <div id="goal-progress-bar"></div>
+                    </div>
+
+                    <small id="goal-count">0 of 0 goals completed</small>
+                </div>
+
+
+                <div class="overview-card">
+                    <p>Scheduled activities</p>
+                    <h2 id="activity-count">0</h2>
+                    <small>Activities in your timetable</small>
+                </div>
+
+
+                <div class="overview-card">
+                    <p>Your vision</p>
+                    <h2>Dream big.</h2>
+                    <small>Turn your ideas into action.</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TIMETABLE PREVIEW -->
+
+        <section class="overview-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="card-label">PLAN YOUR DAY</p>
+                    <h2>Your timetable</h2>
+                </div>
+
+                <button class="text-button" id="open-timetable">
+                    View timetable →
+                </button>
+            </div>
+
+            <div class="overview-card timetable-preview">
+
+                <p class="preview-description">
+                    Your scheduled activities will appear here.
+                </p>
+
+                <div id="dashboard-timetable-preview"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUICK ACCESS -->
+
+        <section class="overview-section">
+
+            <p class="card-label">YOUR PERSONAL SPACE</p>
+            <h2>Explore VISIONA</h2>
+
+            <div class="quick-access-grid">
+
+                <button class="quick-access-card" id="open-vision">
+                    <span>✧</span>
+                    <h3>Vision Board</h3>
+                    <p>Visualize your future.</p>
+                </button>
+
+                <button class="quick-access-card" id="open-goals">
+                    <span>◎</span>
+                    <h3>My Goals</h3>
+                    <p>Track your achievements.</p>
+                </button>
+
+                <button class="quick-access-card" id="open-timetable-card">
+                    <span>▦</span>
+                    <h3>Timetable</h3>
+                    <p>Organize your day.</p>
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            Made for your dreams. Designed by VISIONA.
+        </footer>
+
+    </main>
+
+</section>
+
+<!-- GOALS PLANNER -->
+<section id="goals-section" class="goals-section hidden">
+    <header class="goals-header">
+        <div>
+            <p class="eyebrow">TURN DREAMS INTO ACTION</p>
+            <h1>My <span>Goals.</span></h1>
+        </div>
+        <button id="back-dashboard-btn">← Dashboard</button>
+    </header>
+
+    <div class="goal-form">
+        <h2>Add a goal</h2>
+        <input id="goal-input" type="text" placeholder="What do you want to achieve?">
+        <select id="goal-category" aria-label="Goal category">
+            <option value="Career">Career</option>
+            <option value="Education">Education</option>
+            <option value="Personal">Personal</option>
+            <option value="Health">Health</option>
+        </select>
+        <input id="goal-date" type="date" aria-label="Target date">
+        <button id="add-goal-btn">Add Goal</button>
+    </div>
+
+    <div class="goals-list-container">
+        <h2>Your goals</h2>
+        <div id="goals-list"></div>
+    </div>
+</section>
+
+<!-- TIMETABLE MAKER -->
+<section id="timetable-section" class="hidden">
+    <header class="timetable-header">
+        <div>
+            <p class="eyebrow">PLAN YOUR DAY</p>
+            <h1>My <span>Timetable.</span></h1>
+        </div>
+        <button id="back-from-timetable">← Dashboard</button>
+    </header>
+
+    <div class="timetable-form">
+        <input id="activity-name" type="text" placeholder="Activity name">
+        <input id="activity-time" type="time" aria-label="Activity time">
+        <button id="add-activity-btn">Add Activity</button>
+    </div>
+
+    <div id="timetable-list"></div>
+</section>
+
+<!-- VISION BOARD PAGE -->
+
+<section id="vision-board-section" class="vision-board-section hidden">
+
+    <header class="vision-header">
+        <div>
+            <p class="eyebrow">DREAM IT. VISUALIZE IT.</p>
+            <h1>Your <span>Vision Board.</span></h1>
+            <p class="description">
+                A collection of the things you want to create and achieve.
+            </p>
+        </div>
+
+        <button id="back-from-vision">← Dashboard</button>
+    </header>
+
+    <div class="vision-board-grid" id="vision-board-grid"></div>
+
+</section>
+
+
+
+
+    
+    <script src="onboarding.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
